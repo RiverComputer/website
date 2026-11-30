@@ -378,6 +378,28 @@ article.essay-enter {
   display: block;
 }
 
+.page-image {
+  margin: 28px 0;
+  text-align: center;
+}
+
+.page-image img {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.page-image figcaption {
+  margin-top: 14px;
+}
+
+.page-image figcaption a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .page-body {
   margin: 0;
 }

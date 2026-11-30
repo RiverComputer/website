@@ -57,6 +57,14 @@ function renderArticle(page, svgMarkup) {
     ? `<div class="page-meta">${page.author ? `<span>${page.author}</span>` : ''}${page.date ? `<span>${page.date}</span>` : ''}</div>`
     : '';
 
+  const image = page.image
+    ? `<figure class="page-image">
+        <img src="${page.image.src}" alt="${page.image.alt || ''}"${page.image.width ? ` width="${page.image.width}"` : ''}${page.image.height ? ` height="${page.image.height}"` : ''}>
+        ${page.image.link ? `<figcaption><a href="${page.image.link.href}"${page.image.link.external ? ' target="_blank" rel="noopener noreferrer"' : ''}>${page.image.link.label}</a></figcaption>` : ''}
+      </figure>
+      <hr class="divider">`
+    : '';
+
   return `
     <article class="essay-enter">
       <header class="page-header">
@@ -65,6 +73,7 @@ function renderArticle(page, svgMarkup) {
         ${meta}
       </header>
       <hr class="divider">
+      ${image}
       ${svgMarkup ? `<div class="page-graphic">${svgMarkup}</div>` : ''}
       <div class="page-body">
         ${(page.body || []).map((p) => `<p>${p}</p>`).join('')}

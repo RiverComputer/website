@@ -2,6 +2,16 @@
   "title": "Ecological Institutions",
   "subtitle": "Law, economics, and technology in a more-than-human world",
   "svg": "svgs/ecological-institutions.svg",
+  "image": {
+    "src": "images/ecological-institutions/book.jpg",
+    "alt": "A printed copy of Ecological Institutions by Austin Wade Smith, published by Regen Foundation, lying on a wooden table",
+    "width": 672,
+    "height": 858,
+    "link": {
+      "label": "Contact for purchase",
+      "href": "mailto:aws@rivercomputer.com?subject=Ecological%20Institutions%20%E2%80%94%20purchase"
+    }
+  },
   "body": [
     "Our greatest coordination challenges emerge from what we cannot help but hold in common. Climate, water, biodiversity, public information, and digital infrastructure all exceed the boundaries of any single owner or institution, yet the systems we use to govern them are often built around separation, enclosure, and extraction.",
     "Ecological Institutions begins from the premise that institutions are not neutral containers. They are assemblages of legal, economic, technical, and cultural code that shape what can be seen, valued, owned, governed, and acted upon. Extending this view into the more-than-human world, the book asks how rivers, forests, biomes, and other living systems might become consequential within institutions not only through advocacy, but through standing, value, data, and other forms of agency.",
